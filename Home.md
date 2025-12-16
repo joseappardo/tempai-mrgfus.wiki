@@ -18,6 +18,7 @@ TempAI MRgFUS focuses on **thermal efficiency–aware planning**, moving beyond 
 
 The application is designed to run **fully offline**, locally, without external services.
 
+**TempAI Dashboard**
 <img width="999" height="740" alt="Screenshot 2025-12-16 at 15 04 58" src="https://github.com/user-attachments/assets/baa93b91-b105-4d58-b12a-0ce0d3d5023d" />
 
 ## Key Features
@@ -45,6 +46,7 @@ cd tempai-mrgfus
 conda env create -f environment.yml
 conda activate tempai-mrgfus
 python app/tempai_advmodel_local.py
+```
 
 The application will open automatically at:
 > http://127.0.0.1:7860
@@ -55,6 +57,7 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 python app/tempai_advmodel_local.py
+```
 
 ## Models
 Model files are included in the repository.
@@ -62,7 +65,7 @@ Model files are included in the repository.
 models/
   tempai_minimal_gbr.joblib
   tempai_minimal_linreg.joblib
-
+```
 These models were trained using cross-validated procedures and quality-controlled datasets.
 
 ## Running the Application
@@ -101,11 +104,11 @@ Options include:
 - X-axis: **Energy (kJ)** or **Power (W)**
 - Trajectories: **Raw model** or **logarithmic smooth fit**
 
+**Raw trajectories with Energy on X-axis**
 <img width="651" height="437" alt="Screenshot 2025-12-16 at 15 07 35" src="https://github.com/user-attachments/assets/aa0c5031-8aea-47fc-ba62-fcb41c1c4b48" />
-Trajectories with Energy on X-axis
 
+**Raw trajectories with Power on X-axis**
 <img width="654" height="442" alt="Screenshot 2025-12-16 at 15 07 20" src="https://github.com/user-attachments/assets/6c1a052a-cf3c-412b-97e3-5dd316a0d9fa" />
-Trajectories with Power on X-axis
 
 ## Target Planner
 
